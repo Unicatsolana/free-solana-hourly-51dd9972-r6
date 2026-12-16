@@ -285,11 +285,17 @@ class HourlyBot:
         return orders
 
     def can_buy(self, symbol, seq):
+        # Guard the history index: a batch seq outside the recorded
+        # closes (replayed or out-of-order batch) means no reliable
+        # decision price, so refuse the buy instead of raising.
+        history = self.close_history.get(symbol)
+        if history is None or seq < 0 or seq >= len(history):
+            return False
         return (
             symbol not in self.held_qty
             and symbol not in self.sell_in_flight
             and seq > self.no_buy_through.get(symbol, -1)
-            and self.close_history[symbol][seq] is not None
+            and history[seq] is not None
         )
 
     def entry_orders(self, seq, exits_this_bar):

@@ -7,9 +7,9 @@ agent-fun/bars-replay/v1 line protocol on stdin/stdout, standard library
 only, fully deterministic. A decision on one hourly bar fills at the next
 bar's open; the harness flattens what is still held when the window ends.
 
-<!-- make.fun badges are added when the submission repository is created:
-     the competition badge plus this repository's rank and reward badges,
-     per the kit README template. -->
+[![make.fun bounty](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/Unicatsolana/free-solana-hourly-51dd9972-r6/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/Unicatsolana/free-solana-hourly-51dd9972-r6/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
 
 ## Strategy
 
